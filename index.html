@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KGP ChainFest 2027 | Campus Blockchain Summit</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 1. Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#hero" class="logo">KGP<span>ChainFest</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#speakers">Speakers</a>
+        <a href="#faq">FAQ</a>
+        <a href="#register" class="btn btn-sm">Register</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-btn" aria-label="Toggle dark or light mode">
+          ☀️
+        </button>
+        <button id="menuToggle" class="menu-btn" aria-label="Toggle menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. Hero Section -->
+    <section id="hero" class="hero">
+      <div class="container hero-content">
+        <p class="badge">March 20–21, 2027 · Vikramshila Auditorium, IIT KGP</p>
+        <h1>Build the Future of <span>Web3</span> at KGP ChainFest</h1>
+        <p class="tagline">
+          Two days of smart contract workshops, founder talks, and a 24-hour campus hackathon hosted by students for builders.
+        </p>
+
+        <!-- Bonus: Countdown Timer -->
+        <div class="countdown" id="countdown">
+          <div class="time-box"><span id="days">00</span><small>Days</small></div>
+          <div class="time-box"><span id="hours">00</span><small>Hours</small></div>
+          <div class="time-box"><span id="minutes">00</span><small>Mins</small></div>
+          <div class="time-box"><span id="seconds">00</span><small>Secs</small></div>
+        </div>
+
+        <div class="hero-cta">
+          <a href="#register" class="btn">Register Now</a>
+          <a href="#schedule" class="btn btn-outline">View Schedule</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About the Event</h2>
+        <p class="section-subtitle">
+          Whether you're shipping your first Solidity contract or scaling a decentralized app, KGP ChainFest brings curious minds together to learn, build, and compete.
+        </p>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <h3>500+</h3>
+            <p>Student Builders</p>
+          </div>
+          <div class="stat-card">
+            <h3>12+</h3>
+            <p>Speakers & Mentors</p>
+          </div>
+          <div class="stat-card">
+            <h3>₹1.5L</h3>
+            <p>Hackathon Prize Pool</p>
+          </div>
+          <div class="stat-card">
+            <h3>24h</h3>
+            <p>Non-Stop Building</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Event Schedule -->
+    <section id="schedule" class="section alt-bg">
+      <div class="container">
+        <h2 class="section-title">Event Schedule</h2>
+        <div class="schedule-grid">
+          <div class="schedule-card">
+            <span class="time">Day 1 · 10:00 AM</span>
+            <h3>Opening Keynote</h3>
+            <p>Why decentralized infrastructure matters in 2027 and beyond.</p>
+          </div>
+          <div class="schedule-card">
+            <span class="time">Day 1 · 12:00 PM</span>
+            <h3>Solidity 101 Workshop</h3>
+            <p>Write, compile, and deploy your first smart contract live in Remix IDE.</p>
+          </div>
+          <div class="schedule-card">
+            <span class="time">Day 1 · 04:00 PM</span>
+            <h3>Hackathon Kickoff</h3>
+            <p>Team formation, problem statement release, and mentor office hours.</p>
+          </div>
+          <div class="schedule-card">
+            <span class="time">Day 2 · 04:00 PM</span>
+            <h3>Demo Day & Awards</h3>
+            <p>Finalist pitches, live judging, and prize distribution ceremony.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Speakers & Activities -->
+    <section id="speakers" class="section">
+      <div class="container">
+        <h2 class="section-title">Speakers & Activities</h2>
+        <div class="cards-grid">
+          <div class="card">
+            <div class="avatar">AR</div>
+            <h3>Ananya Rao</h3>
+            <p class="role">Smart Contract Auditor</p>
+            <p>Deep dive into common Solidity vulnerabilities and secure dApp patterns.</p>
+          </div>
+          <div class="card">
+            <div class="avatar">KM</div>
+            <h3>Kabir Mehta</h3>
+            <p class="role">Protocol Engineer</p>
+            <p>How Layer-2 rollups scale Ethereum while keeping fees low.</p>
+          </div>
+          <div class="card">
+            <div class="avatar">⚒️</div>
+            <h3>Build-a-Thon</h3>
+            <p class="role">Competition Track</p>
+            <p>Compete solo or in teams of up to 4 across DeFi, Tooling, and AI × Web3.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bonus: FAQ Accordion -->
+    <section id="faq" class="section alt-bg">
+      <div class="container faq-container">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-item">
+          <button class="faq-question">Do I need prior blockchain experience? <span>+</span></button>
+          <div class="faq-answer">
+            <p>Not at all! Beginners are welcome—our Day 1 workshops start from the basics.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Is there a registration fee? <span>+</span></button>
+          <div class="faq-answer">
+            <p>No, entry is completely free for all registered college students.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Can I participate in a team? <span>+</span></button>
+          <div class="faq-answer">
+            <p>Yes, hackathon teams can have 1 to 4 members. You can also form teams during kickoff.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Registration Form -->
+    <section id="register" class="section">
+      <div class="container form-container">
+        <h2 class="section-title">Register Now</h2>
+        <p class="section-subtitle">Reserve your spot before seats fill up.</p>
+
+        <form id="registrationForm" novalidate>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="e.g., Aarav Sharma" required />
+            <small class="error" id="nameError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="email">College Email</label>
+            <input type="email" id="email" placeholder="e.g., aarav@iitkgp.ac.in" required />
+            <small class="error" id="emailError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="eventSelect">Select Track / Event</label>
+            <select id="eventSelect" required>
+              <option value="">-- Choose an event --</option>
+              <option value="Full Summit Pass">Full Summit Pass (All Days)</option>
+              <option value="Solidity 101 Workshop">Solidity 101 Workshop</option>
+              <option value="24-Hour Hackathon">24-Hour Hackathon</option>
+            </select>
+            <small class="error" id="eventError"></small>
+          </div>
+
+          <button type="submit" class="btn btn-block">Submit Registration</button>
+          <p class="success-msg" id="successMsg"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <h3>KGP<span>ChainFest</span></h3>
+        <p>Kharagpur Blockchain Society · Campus Event Showcase</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:hello@kgpchainfest.in">hello@kgpchainfest.in</a>
+        <a href="#hero">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
